@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BallRight Proxy is a simple text-focused web reader.">
+  <title>BallRight Proxy</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="brand">
+      <div class="mark">B</div>
+      <div>
+        <p class="eyebrow">YOUR WEB, YOUR WAY</p>
+        <h1>BallRight <span>Proxy</span></h1>
+      </div>
+    </header>
+
+    <section class="intro">
+      <p class="tag">A simpler way to read the web</p>
+      <h2>Where do you want to go?</h2>
+      <p class="sub">Enter a public website address and BallRight Proxy will fetch its readable text.</p>
+      <form id="proxy-form">
+        <label class="sr-only" for="url">Website address</label>
+        <input id="url" name="url" type="url" placeholder="https://example.com" autocomplete="url" required>
+        <button id="browse" type="submit">Browse <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="hint">Try a public article or information page. Start with https://</p>
+    </section>
+
+    <section id="status" class="status" aria-live="polite" hidden></section>
+    <article id="result" class="result" hidden>
+      <div class="result-top">
+        <div>
+          <p class="eyebrow">READING THROUGH BALLRIGHT</p>
+          <h2 id="page-title"></h2>
+          <a id="page-url" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+        <button id="clear" class="clear" type="button">Clear</button>
+      </div>
+      <div id="page-text" class="page-text"></div>
+    </article>
+
+    <footer>
+      <p>BallRight Proxy · Text-focused web reader</p>
+      <p class="fine">This starter version does not run website scripts, logins, downloads, or interactive web apps.</p>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
